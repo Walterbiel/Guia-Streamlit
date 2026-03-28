@@ -1,0 +1,32 @@
+# ============================================================
+# .streamlit/config.toml — Configuração global do Streamlit
+# ============================================================
+# Este arquivo configura aparência e comportamento padrão.
+# Não é obrigatório, mas permite customização avançada.
+
+[theme]
+# Cor primária usada em botões, sliders e destaques
+primaryColor = "#FF4B4B"
+
+# Cor de fundo da área principal
+backgroundColor = "#FFFFFF"
+
+# Cor de fundo da sidebar
+secondaryBackgroundColor = "#F0F2F6"
+
+# Cor do texto principal
+textColor = "#262730"
+
+# Fonte usada no app (opções: "sans serif", "serif", "monospace")
+font = "sans serif"
+
+[server]
+# Porta padrão do servidor local
+port = 8501
+
+# Abre navegador automaticamente ao rodar
+headless = false
+
+[browser]
+# Desativa coleta de telemetria (uso anônimo)
+gatherUsageStats = false

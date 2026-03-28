@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python 05_projetos_praticos/projeto_01_dashboard_vendas/gerar_dados.py)"
+    ]
+  }
+}

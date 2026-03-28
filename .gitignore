@@ -1,0 +1,45 @@
+# ============================================================
+# .gitignore — Arquivos ignorados pelo Git
+# ============================================================
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Configurações locais sensíveis
+.env
+.env.local
+secrets.toml
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Outputs e caches
+*.log
+*.tmp
+dist/
+build/
+*.egg-info/
+.cache/
+.pytest_cache/
+
+# Streamlit local cache
+.streamlit/secrets.toml

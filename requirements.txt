@@ -1,0 +1,24 @@
+# ============================================================
+# requirements.txt — Dependências do Guia Completo de Streamlit
+# ============================================================
+# Instale com: pip install -r requirements.txt
+
+# --- Core ---
+streamlit>=1.32.0           # Framework principal de dashboards
+
+# --- Manipulação de Dados ---
+pandas>=2.0.0               # Estruturas de dados (DataFrames, Series)
+numpy>=1.26.0               # Operações numéricas e arrays
+
+# --- Visualização ---
+matplotlib>=3.8.0           # Gráficos estáticos e customizáveis
+seaborn>=0.13.0             # Gráficos estatísticos sobre matplotlib
+plotly>=5.18.0              # Gráficos interativos e dashboards
+
+# --- Machine Learning (Projeto Prático 03) ---
+scikit-learn>=1.4.0         # Algoritmos de ML: treino, predição, métricas
+
+# --- Extras Úteis ---
+openpyxl>=3.1.0             # Leitura/escrita de arquivos Excel (.xlsx)
+Pillow>=10.0.0              # Manipulação de imagens (PIL)
+requests>=2.31.0            # Requisições HTTP (consumo de APIs)
